@@ -1,0 +1,327 @@
+.t {
+    position: relative;
+    border: 3px solid navy;
+    width: 640px;
+    height: 640px;
+    background-color: black;
+}
+
+.c1 {
+    position: absolute;
+    
+    width: 80px;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+    background-color: white;
+}
+
+.c2 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 0px;
+    left: 160px;
+    background-color: white;
+}
+
+.c3 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 0px;
+    left: 320px;
+    background-color: white;
+}
+
+.c4 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 0px;
+    left: 480px;
+    background-color: white;
+}
+
+.c5 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 80px;
+    background-color: white;
+}
+
+.c6 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 240px;
+    background-color: white;
+}
+
+.c7 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 400px;
+    background-color: white;
+}
+
+.c8 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 80px;
+    left: 560px;
+    background-color: white;
+}
+
+.c9 {
+    position: absolute;
+    
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    left: 0px;
+    background-color: white;
+}
+
+.c10 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    left: 160px;
+    background-color: white;
+}
+
+.c11 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    left: 320px;
+    background-color: white;
+}
+
+.c12 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 160px;
+    left: 480px;
+    background-color: white;
+}
+
+.c13 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 80px;
+    background-color: white;
+}
+
+.c14 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 240px;
+    background-color: white;
+}
+
+.c15 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 400px;
+    background-color: white;
+}
+
+.c16 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 240px;
+    left: 560px;
+    background-color: white;
+}
+
+.c17 {
+    position: absolute;
+    
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    left: 0px;
+    background-color: white;
+}
+
+.c18 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    left: 160px;
+    background-color: white;
+}
+
+.c19 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    left: 320px;
+    background-color: white;
+}
+
+.c20 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 320px;
+    left: 480px;
+    background-color: white;
+}
+
+.c21 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 80px;
+    background-color: white;
+}
+
+.c22 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 240px;
+    background-color: white;
+}
+
+.c23 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 400px;
+    background-color: white;
+}
+
+.c24 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 400px;
+    left: 560px;
+    background-color: white;
+}
+
+.c25 {
+    position: absolute;
+    
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    left: 0px;
+    background-color: white;
+}
+
+.c26 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    left: 160px;
+    background-color: white;
+}
+
+.c27 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    left: 320px;
+    background-color: white;
+}
+
+.c28 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 480px;
+    left: 480px;
+    background-color: white;
+}
+
+.c29 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 80px;
+    background-color: white;
+}
+
+.c30 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 240px;
+    background-color: white;
+}
+
+.c31 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 400px;
+    background-color: white;
+}
+
+.c32 {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+    top: 560px;
+    left: 560px;
+    background-color: white;
+}
